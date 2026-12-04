@@ -35,8 +35,13 @@ Aplicativo mobile para reserva de horários do estúdio de fotografia do curso d
 ## Tecnologias
 
 - Flutter 3.41.9 e Dart 3.11.5
-- Firebase Authentication e Cloud Firestore
+- Firebase Authentication, Cloud Firestore
 - Arquitetura MVVM
+- Visual Studio Code: 1.114.0
+- Sistemas Operacionais dos Desenvolvedores
+  - Windows 11;
+  - Linux Pop!_OS 24.04 LTS;
+  - Linux Debian Trixie. 
 
 ## Como executar
 
