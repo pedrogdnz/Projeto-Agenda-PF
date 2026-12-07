@@ -58,7 +58,7 @@ Aplicativo mobile para reserva de horários do estúdio de fotografia do curso d
 | Backend | Firebase Authentication e Cloud Firestore (serviços em nuvem; **não há banco de dados para instalar na máquina**) |
 | Arquitetura | MVVM (View → ViewModel → Repository → Service) |
 | IDE | Visual Studio Code **1.114.0** + extensões *Dart* e *Flutter* |
-| SDK Android e emulador | Android Studio `<PREENCHER: versão usada pela equipe>` |
+| SDK Android e emulador | Android Studio **2026.2.1** |
 | Sistemas operacionais dos desenvolvedores | Windows 11; Linux Pop!_OS 24.04 LTS; Linux Debian 13 (Trixie) |
 
 ## Softwares necessários
@@ -67,9 +67,9 @@ Lista completa do que precisa estar instalado para abrir o código-fonte, compil
 
 | # | Software | Versão | Para que serve | Obrigatório |
 |---|---|---|---|---|
-| 1 | **Git** | `<PREENCHER: versão>` | Exigido pelo Flutter para funcionar; também usado para clonar o repositório | Sim |
+| 1 | **Git** | 2.43.0 | Exigido pelo Flutter para funcionar; também usado para clonar o repositório | Sim |
 | 2 | **Flutter SDK** | 3.41.9 (stable) — inclui o Dart 3.11.5 | Framework e compilador do aplicativo | Sim |
-| 3 | **Android Studio** | `<PREENCHER: versão>` | Fornece o Android SDK, o emulador e o JDK (JetBrains Runtime embutido — **não é preciso instalar outro Java**) | Sim |
+| 3 | **Android Studio** | 2026.2.1 | Fornece o Android SDK, o emulador e o JDK (JetBrains Runtime embutido — **não é preciso instalar outro Java**) | Sim |
 | 4 | **Componentes do Android SDK** (instalados pelo *SDK Manager* do Android Studio) | Versão sugerida pelo `flutter doctor` | *Android SDK Platform*, *Build-Tools*, *Command-line Tools*, *Platform-Tools*, *Android Emulator* e uma imagem de sistema **com Google Play** | Sim |
 | 5 | **Visual Studio Code** | 1.114.0 | IDE para abrir e editar o código-fonte | Sim |
 | 6 | **Extensão Dart** (`Dart-Code.dart-code`) para o VS Code | A mais recente compatível com o VS Code 1.114.0 | Suporte à linguagem Dart | Sim |
